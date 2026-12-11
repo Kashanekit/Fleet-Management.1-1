@@ -1,0 +1,4 @@
+port=8080
+db.url=jdbc:h2:file:./data/fleet
+db.user=sa
+db.password=

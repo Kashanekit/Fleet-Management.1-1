@@ -1,0 +1,5 @@
+/config.properties
+/data/
+/target/
+/.idea/
+*.iml
