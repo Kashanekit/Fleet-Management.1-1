@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Учёт автопарка компании</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body><header><div><small>FLEET · ЛОКАЛЬНЫЙ УЧЁТ</small><h1>Учёт автопарка компании</h1></div><span>Java 21 / H2</span></header>
+<main><nav aria-label="Разделы"><button data-section="summary" class="active">Обзор</button><button data-section="cars">Автомобили и ТО</button><button data-section="drivers">Водители</button><button data-section="fines">Штрафы</button><button data-section="fuel">Топливо</button></nav>
+<p id="message" role="status" hidden></p>
+<section id="overview"><h2>Сводка автопарка</h2><div id="summary" class="summary"></div><p class="hint">ТО «Скоро» — сегодня или в ближайшие 30 дней. Для обновления дат ТО откройте карточку автомобиля.</p></section>
+<section id="workspace" hidden><h2 id="title"></h2><form id="search" class="filters"><label id="searchLabel">Поиск<input name="q" maxlength="100"></label><label id="relatedLabel" hidden>Связь<select name="related"></select></label><label id="mileageLabel" hidden>Пробег до, км<input name="maxMileage" type="number" min="0" max="10000000"></label><button>Найти</button><button type="button" id="clearFilters" class="secondary">Сбросить</button></form>
+<div class="tableWrap"><table><thead><tr id="columns"></tr></thead><tbody id="rows"></tbody></table></div>
+<h3 id="editTitle">Новая запись</h3><form id="edit"><input type="hidden" name="id"><div id="fields" class="fields"></div><div class="formActions"><button>Сохранить</button><button type="button" id="resetEdit" class="secondary">Очистить</button></div></form></section>
+<footer>Локальное приложение · Данные сохраняются в файловой БД H2.</footer></main></body></html>

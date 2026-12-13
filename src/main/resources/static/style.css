@@ -1,0 +1,48 @@
+*{box-sizing:border-box}
+body{margin:0;font:15px/1.5 system-ui,Arial,sans-serif;color:#172b3b;background:#eef2f5}
+header{background:#17364b;color:#fff;padding:24px max(5%,calc((100% - 1200px)/2));display:flex;justify-content:space-between;align-items:center;gap:16px}
+header small{letter-spacing:2px;color:#a7d0d9;font-size:11px}
+header h1{margin:5px 0;font-size:27px}
+header span{font-size:13px;white-space:nowrap}
+main{max-width:1260px;margin:24px auto;padding:0 20px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+button{font:inherit;cursor:pointer;background:#17677c;color:#fff;border:0;border-radius:6px;padding:9px 15px}
+nav button,.secondary{background:#e0e8ed;color:#17364b}
+nav .active{background:#17677c;color:white}
+button:hover{filter:brightness(.92)}
+section{padding:24px;background:white;border:1px solid #d9e2e7;border-radius:10px}
+h2,h3{margin:0 0 16px}
+h3{margin-top:24px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px}
+.summary article{background:#f0f6f7;border-left:4px solid #17677c;border-radius:6px;padding:18px}
+.summary strong{font-size:28px;display:block;margin-top:8px}
+.summary small{color:#47606d}
+.filters,.fields,.formActions{display:flex;align-items:end;gap:12px;flex-wrap:wrap}
+.fields label{flex:1 1 190px}
+.formActions{margin-top:16px}
+label{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#41596a}
+input,select{font:inherit;min-height:39px;padding:8px;border:1px solid #b8c8d0;border-radius:5px;background:#fff;color:#172b3b;min-width:0}
+input:focus,select:focus{outline:2px solid #80becb}
+.tableWrap{overflow:auto;margin-top:18px}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:left;border-bottom:1px solid #e1e8ec;padding:10px 8px;white-space:normal}
+th{background:#eaf1f4;font-weight:600}
+.actions{white-space:nowrap}
+.actions button{font-size:12px;padding:5px 8px}
+.actions [data-delete]{background:#a84444}
+.status{white-space:nowrap;padding:3px 7px;border-radius:5px}
+.overdue{background:#fce6e6;color:#a12c2c}
+.soon{background:#fff0cc;color:#805600}
+.normal{background:#dff3e9;color:#14613d}
+.hint,footer{font-size:13px;color:#536e7d;margin-top:18px}
+#message{padding:12px;border-radius:6px}
+.error{background:#fce5e5;color:#962d2d}
+.ok{background:#e2f1e8;color:#1a633b}
+[hidden]{display:none!important}
+@media(max-width:650px){
+header{padding:18px}
+header h1{font-size:20px}
+header span{display:none}
+main{padding:0 10px}
+section{padding:15px}
+}
